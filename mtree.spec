@@ -24,9 +24,9 @@ missing from either the file hierarchy or the specification.
 
 %prep
 %setup -q -n %{name}-%{version}.cvs
-%patch -p1
-%patch2 -p1
-%patch3 -p1
+%patch 0 -p1
+%patch 2 -p1
+%patch 3 -p1
 
 %build
 %set_build_flags
