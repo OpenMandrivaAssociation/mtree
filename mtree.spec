@@ -11,6 +11,7 @@ Source:  %{name}-%{version}.cvs.tar.bz2
 Patch:   mtree-3.1-owl-linux.patch
 Patch2:  %{name}-%{version}.cvs-alt-getlogin.patch
 Patch3:  mtree-3.1-owl-fixes.patch
+Patch4:  mtree-compile-flag.patch
 
 BuildRequires:	make
 BuildRequires: pkgconfig(openssl)
@@ -27,6 +28,7 @@ missing from either the file hierarchy or the specification.
 %patch 0 -p1
 %patch 2 -p1
 %patch 3 -p1
+%patch 4 -p1
 
 %build
 %set_build_flags
